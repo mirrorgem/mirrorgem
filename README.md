@@ -2,7 +2,7 @@
 
 ${\textsf{\color{#ff2e00}PONY}}$ ${\textsf{\color{#ff5500}TOWNS}}$ ${\textsf{\color{#ff8800}LOTTIE}}$ ${\textsf{\color{#ffb200}MATTHEWS}}$ 
 
-[♡](https://github.com/ponytown-nominations) [♡](https://github.com/pt-hall-of-media) [♡](https://github.com/cosplaytown) [♡](https://github.com/paw-town) [♡](https://github.com/Ponytowns-rewards)
+[♡](https://github.com/ponytown-nominations) [♡](https://github.com/pt-hall-of-media) [♡](https://github.com/cosplaytown) [♡](https://github.com/paw-town) [♡](https://github.com/Ponytowns-rewards) [♡](https://github.com/PT-FANtastic-Hall)
 
 ${\textsf{\color{#ff2e00}thank}}$ ${\textsf{\color{#ff5500}you}}$ ${\textsf{\color{#ff8800}my}}$ ${\textsf{\color{#ffb200}GOATS}}$ 
 
