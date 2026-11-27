@@ -1,19 +1,16 @@
-<div align="center">
+ <div align="center">
 
-${\textsf{\color{#ff2e00}PONY}}$ ${\textsf{\color{#ff5500}TOWNS}}$ ${\textsf{\color{#ff8800}LOTTIE}}$ ${\textsf{\color{#ffb200}MATTHEWS}}$ 
+<details> <summary>ㅤ 𐂂ㅤ </summary> 
 
-[♡](https://github.com/ponytown-nominations) [♡](https://github.com/pt-hall-of-media) [♡](https://github.com/cosplaytown) [♡](https://github.com/paw-town) [♡](https://github.com/Ponytowns-rewards) [♡](https://github.com/PT-FANtastic-Hall)
+<sub>  my pt nominations <3 </br> [♡](https://github.com/ponytown-nominations) [♡](https://github.com/pt-hall-of-media) [♡](https://github.com/cosplaytown) [♡](https://github.com/paw-town) [♡](https://github.com/Ponytowns-rewards) [♡](https://github.com/PT-FANtastic-Hall) </br> thank you to everyone !! it really means a lot :o3
+   </sub>
 
-${\textsf{\color{#ff2e00}thank}}$ ${\textsf{\color{#ff5500}you}}$ ${\textsf{\color{#ff8800}my}}$ ${\textsf{\color{#ffb200}GOATS}}$ 
+</details>
 
-![](https://komarev.com/ghpvc/?username=mirrorgem&label=͙͘͡⌖&color=d8492d) 
+<img width=300 height=150 src=https://files.catbox.moe/g5ncl4.jpg>
 
-<img src="https://files.catbox.moe/yt8hbe.webp" />
+<details> <summary>ㅤ🪓ㅤ </summary> 
 
-${\textsf{\color{#ff2e00}under}}$ ${\textsf{\color{#ff5500}16}}$ ${\textsf{\color{#ff8800}limit}}$ ${\textsf{\color{#ffb200}interactions}}$ 
+<sub> lottieㅤ⌖ㅤbonnie ㅤ . ㅤ18y wolfthing lesbianㅤ ⟢ ㅤshe it he </br> -16 limit interactionsㅤ 𓏻 ㅤnone at all preferred, though </br> c+h always encouraged !! ㅤ  ㅤeven if im on dniuf/c ㅤ಄ </br> [atabook](https://lottieshauna.atabook.org)  ㅤ[rentry](https://rentry.co/lottiematthews) ㅤ[strawpage](https://lilycrow.straw.page) ㅤ[prns page](https://en.prounouns.page/@deerprophet) </sub>
 
-${\textsf{\color{#ff2e00}c*h}}$ ${\textsf{\color{#ff3f00}heavily}}$ ${\textsf{\color{#ff5500}encouraged!}}$ ${\textsf{\color{#ff6e00}PLEASE}}$ ${\textsf{\color{#ff8800}sit}}$ ${\textsf{\color{#ffa100}with}}$ ${\textsf{\color{#ffb200}me!!}}$ 
-
-${\textsf{\color{#ff2e00}pro}}$ ${\textsf{\color{#ff3f00}dark}}$ ${\textsf{\color{#ff5500}anti}}$ ${\textsf{\color{#ff6e00}shippers}}$ ${\textsf{\color{#ff8800}do}}$ ${\textsf{\color{#ffa100}not}}$ ${\textsf{\color{#ffb200}interact}}$ 
-
-[![](https://files.catbox.moe/jyfw5h.webp)](https://lottieshauna.atabook.org) [![](https://files.catbox.moe/y0gz1t.webp)](https://deerprophet.straw.page) [![](https://files.catbox.moe/ssrafz.webp)](https://rentry.co/lottiematthews)
+</details>
