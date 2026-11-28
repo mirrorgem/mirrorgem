@@ -11,6 +11,6 @@
 
 <details> <summary>ㅤ🪓ㅤ </summary> 
 
-<sub> lottieㅤ⌖ㅤbonnie ㅤ . ㅤ18y wolfthing lesbianㅤ ⟢ ㅤshe it he </br> -16 limit interactionsㅤ 𓏻 ㅤnone at all preferred, though </br> c+h always encouraged !! ㅤ  ㅤeven if im on dniuf/c ㅤ಄ </br> [atabook](https://lottieshauna.atabook.org)  ㅤ[rentry](https://rentry.co/lottiematthews) ㅤ[strawpage](https://lilycrow.straw.page) ㅤ[prns page](https://en.prounouns.page/@deerprophet) </sub>
+<sub> lottieㅤ⌖ㅤbonnie ㅤ . ㅤ18y wolfthing lesbianㅤ ⟢ ㅤshe it he </br> -16 limit interactionsㅤ 𓏻 ㅤnone at all preferred, though </br> c+h always encouraged !! ㅤ  ㅤeven if im on dniuf/c ㅤ಄ </br> [atabook](https://lottieshauna.atabook.org)  ㅤ[rentry](https://rentry.co/lottiematthews) ㅤ[strawpage](https://lilycrow.straw.page) ㅤ[prns page](https://en.pronouns.page/@deerprophet) </sub>
 
 </details>
